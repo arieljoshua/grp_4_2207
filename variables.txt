@@ -1,9 +1,8 @@
 
-============================================================
 GROUP 4 BANKING SYSTEM
 PROJECT NAME: grp_4_2207
 CLASS: BBIT 2.2
-============================================================
+
 
 VARIABLE NAMING CONVENTION
 
@@ -11,9 +10,9 @@ We will use camelCase when naming variables.
 Variable names should be descriptive and meaningful.
 Each variable will use an appropriate VB.NET data type.
 
-============================================================
+
 1. LOGIN AND AUTHENTICATION VARIABLES
-============================================================
+
 
 username - String
 Reason: String is used because usernames contain letters and may
@@ -35,9 +34,9 @@ loginStatus - Boolean
 Reason: Boolean is used because login can either be successful
 (True) or unsuccessful (False).
 
-============================================================
+
 2. CUSTOMER DETAILS VARIABLES
-============================================================
+
 
 customerId - Integer
 Reason: Integer is used because the customer ID is a whole-number
@@ -65,9 +64,9 @@ leading zeros and are not used in calculations.
 dateOfBirth - Date
 Reason: Date is used because it stores a person's date of birth.
 
-============================================================
+
 3. BANK ACCOUNT VARIABLES
-============================================================
+
 
 accountId - Integer
 Reason: Integer is used because the account ID is a whole-number
@@ -88,9 +87,9 @@ and require accurate decimal calculations.
 accountStatus - String
 Reason: String is used to store statuses such as Active or Closed.
 
-============================================================
+
 4. DEPOSIT VARIABLES
-============================================================
+
 
 depositId - Integer
 Reason: Integer is used because the deposit ID is a whole-number
@@ -105,9 +104,9 @@ Reason: Date is used to record when a deposit was made.
 depositMethod - String
 Reason: String is used to store methods such as Cash or Mobile Money.
 
-============================================================
+
 5. TRANSFER VARIABLES
-============================================================
+
 
 transferId - Integer
 Reason: Integer is used because the transfer ID is a whole-number
@@ -129,9 +128,9 @@ transferStatus - String
 Reason: String is used to store statuses such as Pending,
 Successful or Failed.
 
-============================================================
+
 6. TRANSACTION HISTORY VARIABLES
-============================================================
+
 
 transactionId - Integer
 Reason: Integer is used because the transaction ID is a
@@ -150,9 +149,9 @@ Reason: Date is used to record when a transaction occurred.
 transactionDescription - String
 Reason: String is used because transaction descriptions contain text.
 
-============================================================
+
 7. LOAN VARIABLES
-============================================================
+
 
 loanId - Integer
 Reason: Integer is used because the loan ID is a whole-number
@@ -178,9 +177,9 @@ loanStatus - String
 Reason: String is used to store statuses such as Pending,
 Approved or Rejected.
 
-============================================================
+
 8. GENERAL APPLICATION VARIABLES
-============================================================
+
 
 errorMessage - String
 Reason: String is used to store error messages containing text.
@@ -195,6 +194,5 @@ Reason: String is used to store text entered into search fields.
 recordCount - Integer
 Reason: Integer is used to count the number of records.
 
-============================================================
+
 END OF VARIABLES DOCUMENT
-============================================================
